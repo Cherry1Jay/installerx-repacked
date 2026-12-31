@@ -17,7 +17,7 @@
 
 ## 产物
 
-<https://github.com/FairyJJ/installerx-repacked/releases>
+<https://github.com/Cherry1Jay/installerx-repacked/releases>
 
 ```
 installerx-<upstream-tag>-repacked.apk

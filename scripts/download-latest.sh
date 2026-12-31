@@ -6,7 +6,7 @@
 #   OUT=/tmp/apk ./scripts/download-latest.sh
 set -euo pipefail
 
-REPO="${REPO:-FairyJJ/installerx-repacked}"
+REPO="${REPO:-Cherry1Jay/installerx-repacked}"
 APP="installerx"
 OUT="${OUT:-./dist}"
 mkdir -p "$OUT"
