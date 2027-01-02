@@ -141,3 +141,21 @@ InstallerX-Revived 的全部功能（安装器 UI、Shizuku/Dhizuku 支持、安
 2. **风险自负**：替换系统安装器属于系统级改动，可能导致无法安装或卸载应用、安装器异常、无法开机、数据丢失，甚至需要线刷才能恢复。使用前请自行备份重要数据并确认设备具备救砖能力；因使用本产物造成的任何直接或间接损失，本仓库及维护者不承担责任。
 3. **商标与版权**：文中提及的 Xiaomi、HyperOS、MIUIPackageInstaller、InstallerX、Shizuku、Dhizuku 等商标及产品名称，其商标权与著作权均归其合法所有者所有。上游代码、界面与资源的版权归 [wxxsfxyzm](https://github.com/wxxsfxyzm) 所有，本仓库仅提供包名替换与重签名这一层改动。
 4. **授权范围**：上游以 GPL-3.0 授权，本仓库产物作为派生作品同样以 GPL-3.0 分发；分发时须保留原作者的版权与许可声明，并提供对应源码（上游 tag + `scripts/repack.py`）。若你认为本仓库的存在侵犯了你的权益，请提交 issue，维护者会及时处理（含删除仓库与相关 Release）。
+
+<!-- donate:start -->
+---
+
+## 支持作者 / Support the author
+
+本项目**完全免费开源**，不设付费版、不做功能阉割。如果它确实帮到了你，欢迎去我的[爱发电主页](https://afdian.com/a/Cherry1Jay)请我喝杯咖啡 ☕
+
+- **一次付清，绝不自动扣款**：¥5 / ¥10 / ¥20 / ¥50 / ¥100 档位，按份购买、没有包月订阅，付一次就是一次。
+- 爱发电收银台内直接支持**支付宝 / 微信支付**，不用保存收款码，也不用私下转账。
+- 打赏完全自愿：不打赏不影响任何功能与后续更新，点个 Star ⭐ 或反馈使用体验同样是很大的支持。
+
+> 说明：本仓库为个人二改 / 移植 / 维护版本，打赏仅针对本人的适配、二改与维护工作；也欢迎支持各上游原项目的作者。
+
+👉 **[前往爱发电为我发电（发电 ¥5 ~ ¥100，无「/月」订阅）](https://afdian.com/a/Cherry1Jay)**
+
+<sub>Free and open source — voluntary one-time tips via Afdian (no subscription, no auto-renewal), never required.</sub>
+<!-- donate:end -->
